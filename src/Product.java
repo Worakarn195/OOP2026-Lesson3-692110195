@@ -5,7 +5,10 @@ public class Product {
     int stock;
     String category;
     // TODO Task 1: a shared counter and an id for each product
+    static int totalProducts = 0;
+    int id;
     // TODO Task 3: constants
+    
 
     Product(String code, String name, double price, int stock, String category) {
         this.code = code;
@@ -14,6 +17,8 @@ public class Product {
         this.stock = stock;
         this.category = category;
         // TODO Task 1: count this product and give it an id
+        totalProducts++;
+        this.id = totalProducts;
     }
 
     Product(String code, String name, double price) {

@@ -9,7 +9,6 @@ public class Product {
     int id;
     // TODO Task 3: constants
     
-
     Product(String code, String name, double price, int stock, String category) {
         this.code = code;
         this.name = name;
@@ -48,4 +47,16 @@ public class Product {
     }
 
     // TODO Task 2: static methods
+    static int getTotalProducts(){
+        return totalProducts;
+    }
+    static Product cheaper(Product a, Product b){
+        Product cheaper;
+        if( a.price <= b.price){
+            cheaper = a;
+        }else {
+            cheaper = b;
+        }
+        return cheaper;
+    }
 }
